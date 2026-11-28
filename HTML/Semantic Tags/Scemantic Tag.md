@@ -1,6 +1,6 @@
 ### Semantic HTML Tags - Semantic tags are HTML elements that clearly describe their meaning and purpose.
 
-### <em> vs <strong> in HTML
+ <em> vs <strong> in HTML
 
   - Both <em> and <strong> are semantic HTML tags used to emphasize text, but they communicate different meanings.
 
