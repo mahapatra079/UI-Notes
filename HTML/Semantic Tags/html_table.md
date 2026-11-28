@@ -134,12 +134,12 @@
 
     ## Difference Between Cellpadding and Cellspacing
 
-    Feature	        Cellpadding	        Cellspacing
-
-    Purpose 	    Space inside cell	Space between cells
-    Position	    Inner spacing	    Outer spacing
-    Affects	Cell    content and border	Adjacent cells
-    HTML5 support   Not supported	    Not supported
+| Feature | Cellpadding | Cellspacing |
+| --- | --- | --- |
+| Purpose | Space inside cell | Space between cells |
+| Position | Inner spacing | Outer spacing |
+| Affects | Cell content and border | Adjacent cells |
+| HTML5 support | Not supported | Not supported |
 
     Note:- Both cellpadding and cellspacing are obsolete in HTML5. Use CSS instead.
 
