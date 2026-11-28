@@ -136,15 +136,15 @@
 
         ## Important `<ol>` attributes
 
-        | Attribute | Purpose |
-        | --- | --- |
-        | `type="1"` | Numbers (default) |
-        | `type="A"` | Uppercase letters |
-        | `type="a"` | Lowercase letters |
-        | `type="I"` | Uppercase Roman numbers |
-        | `type="i"` | Lowercase Roman numbers |
-        | `start="5"` | Starts numbering from 5 |
-        | `reversed` | Displays numbering in reverse order |
+        Attribute	Purpose
+
+        type="1"	Numbers (default)
+        type="A"	Uppercase letters
+        type="a"	Lowercase letters
+        type="I"	Uppercase Roman numbers
+        type="i"	Lowercase Roman numbers
+        start="5"	Starts numbering from 5
+        reversed	Displays numbering in reverse order
 
         Ex (Output: C, D, E):
         ```html
