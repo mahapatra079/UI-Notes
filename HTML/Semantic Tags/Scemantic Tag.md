@@ -1,10 +1,10 @@
 ### Semantic HTML Tags - Semantic tags are HTML elements that clearly describe their meaning and purpose.
 
- <em> vs <strong> in HTML
+`<em>` vs `<strong>` in HTML
 
-  - Both <em> and <strong> are semantic HTML tags used to emphasize text, but they communicate different meanings.
+  - Both `<em>` and `<strong>` are semantic HTML tags used to emphasize text, but they communicate different meanings.
 
-  1) <em> – Emphasis 
+  1) `<em>` – Emphasis
           - Indicates stress emphasis on a particular word or phrase.
           - Usually displayed in italic by default.
           - Screen readers may convey the emphasis through speech.
@@ -16,7 +16,7 @@
      </p>
      ```
   
-  2) <strong> – Strong Importance
+  2) `<strong>` – Strong Importance
               - Indicates that text has strong importance, seriousness, or urgency.
               - Usually displayed in bold by default.
               - Provides semantic importance to the content.
@@ -30,23 +30,25 @@
      ```
 
 
-## Tag	Purpose
+## Tag Purpose
 
-<i>	        Text in an alternate voice or mood
-<b>	        Draw attention to text without adding importance
-<em>	    Stress emphasis
-<strong>	Strong importance
+| Tag | Purpose |
+| --- | --- |
+| `<i>` | Text in an alternate voice or mood |
+| `<b>` | Draw attention to text without adding importance |
+| `<em>` | Stress emphasis |
+| `<strong>` | Strong importance |
 
 
 ### Heading Tags in HTML (H1 to H6)
 
-   - HTML provides six heading tags, from <h1> to <h6>, to define headings and subheadings on a webpage.
+   - HTML provides six heading tags, from `<h1>` to `<h6>`, to define headings and subheadings on a webpage.
    - They help organize content into a meaningful hierarchy and improve readability, accessibility, and SEO.
 
 
 ## Types of Heading Tags
 
-    Tag	Purpose	Default size
+    Tag	    Purpose	                        Default size
 
     <h1>	Main heading	                Largest
     <h2>	Major section heading	        Large
@@ -58,23 +60,23 @@
 ## Important Rules for Heading Tags
    1. HTML provides six heading levels: H1 to H6.
    2. Use headings in a logical hierarchical order.
-   3. Use <h1> for the main page topic.
-   4. Use <h2> for major sections.
-   5. Use <h3> for subsections under H2.
+   3. Use `<h1>` for the main page topic.
+   4. Use `<h2>` for major sections.
+   5. Use `<h3>` for subsections under H2.
    6. Don't use heading tags just to make text bigger or bold; use CSS for styling.
    7. Don't skip heading levels unnecessarily.
 
 ## Note - Remember this distinction:
-        - <h1> to <h6> → Content hierarchy.
-        - <strong> → Importance.
-        - <em> → Stress emphasis.
-        - <b> → Visual attention.
-        - <i> → Alternate voice or mood.
+        - `<h1>` to `<h6>` → Content hierarchy.
+        - `<strong>` → Importance.
+        - `<em>` → Stress emphasis.
+        - `<b>` → Visual attention.
+        - `<i>` → Alternate voice or mood.
 
 
 ### Paragraph, Line Break & Horizontal Rule Tags
 
- 1. Paragraph Tag – <p>
+ 1. Paragraph Tag – `<p>`
 
     - Used to define a paragraph of text.
     - It is a block-level element.
@@ -86,7 +88,7 @@
     <p>It is used to structure web pages.</p>
     ```
 
- 2. Line Break Tag – <br>
+ 2. Line Break Tag – `<br>`
 
    - Used to break a line without starting a new paragraph.
    - It is a void element (no closing tag).
@@ -101,7 +103,7 @@
     ```
 
 
- 3. Horizontal Rule Tag – <hr>
+ 3. Horizontal Rule Tag – `<hr>`
 
     - Used to create a thematic break between content sections.
     - It is a void element.
@@ -113,13 +115,13 @@
 
  ## HTML lists are used to group related information in a structured format. HTML provides three main types of lists.
 
-   1. Ordered List (<ol>)
-   2. Unordered List (<ul>)
-   3. Description List (<dl>)
+   1. Ordered List (`<ol>`)
+   2. Unordered List (`<ul>`)
+   3. Description List (`<dl>`)
    4. Nested List
 
 
-    1. Ordered List – <ol> ---> An ordered list displays items in a specific sequence, usually using numbers.
+    1. Ordered List – `<ol>` ---> An ordered list displays items in a specific sequence, usually using numbers.
 
         Ex:
         ```html
@@ -132,7 +134,7 @@
         </ol>
         ```
 
-        ## Important <ol> attributes
+        ## Important `<ol>` attributes
 
         Attribute	Purpose
 
@@ -153,7 +155,7 @@
         </ol>
         ```
 
-   2. Unordered List – <ul> ---> An unordered list displays items using bullet points instead of numbers.
+   2. Unordered List – `<ul>` ---> An unordered list displays items using bullet points instead of numbers.
 
         Ex:
         ```html
@@ -168,11 +170,11 @@
 
         ## Important CSS list-style-type values
           
-        Value	Appearance
-        disc	Filled circle
-        circle	Empty circle
-        square	Square bullet
-        none	No bullet
+            Value	Appearance
+            disc	Filled circle
+            circle	Empty circle
+            square	Square bullet
+            none	No bullet
 
         Ex:
         ```css
@@ -181,13 +183,13 @@
         }
         ```
     
-    3. Description List – <dl> ---> A description list is used to display terms along with their descriptions.
+    3. Description List – `<dl>` ---> A description list is used to display terms along with their descriptions.
 
         ## It uses three tags:  
 
-            - <dl> – Defines the description list.
-            - <dt> – Defines the term.
-            - <dd> – Defines the description.
+            - `<dl>` – Defines the description list.
+            - `<dt>` – Defines the term.
+            - `<dd>` – Defines the description.
 
         Ex:
         ```html
@@ -223,13 +225,13 @@
        ```
 
 
-### HTML Links (<a>) and Images (<img>) ---> These are two of the most important HTML elements used in frontend development.
+### HTML Links (`<a>`) and Images (`<img>`) ---> These are two of the most important HTML elements used in frontend development.
 
- ## <a> – Used to create hyperlinks and navigate between pages or resources.
- ## <img> – Used to display images on a webpage.
+ ## `<a>` – Used to create hyperlinks and navigate between pages or resources.
+ ## `<img>` – Used to display images on a webpage.
 
 
- 1. Anchor Tag – <a>  ---> The anchor tag is used to create hyperlinks. It allows users to navigate to another webpage, website, file, email address, or a specific section of the same page.
+ 1. Anchor Tag – `<a>`  ---> The anchor tag is used to create hyperlinks. It allows users to navigate to another webpage, website, file, email address, or a specific section of the same page.
 
      Syntax:
      ```html
@@ -242,7 +244,7 @@
      ```
 
 
-## Important attributes of <a>
+## Important attributes of `<a>`
 
     Attribute	        Purpose
 
@@ -312,7 +314,7 @@ Ex:
 
          
 
- 3. Image Tag – <img> ---> The image tag is used to display images on a webpage.
+ 3. Image Tag – `<img>` ---> The image tag is used to display images on a webpage.
               - It is a void element, meaning it doesn't require a closing tag.
 
      Syntax:
@@ -330,15 +332,16 @@ Ex:
      />
      ```
     
-    ## Important attributes of <img>
+    ## Important attributes of `<img>`
          
-        Attribute	    Purpose
-        src	            Specifies the image path
-        alt         	Provides alternative text
-        width	        Sets image width
-        height	        Sets image height
-        loading	        Controls loading behavior
-        title	        Provides additional information
+    | Attribute | Purpose |
+    | --- | --- |
+    | `src` | Specifies the image path |
+    | `alt` | Provides alternative text |
+    | `width` | Sets image width |
+    | `height` | Sets image height |
+    | `loading` | Controls loading behavior |
+    | `title` | Provides additional information |
 
 ## Understanding alt ---> The alt attribute provides alternative text when an image cannot be displayed and makes image content accessible to screen-reader users.
 
@@ -365,7 +368,7 @@ Ex:
   />
   ```
 
-# Can We Use <img> Inside <a> ?
+# Can We Use `<img>` Inside `<a>`?
     
    Yes! This is frequently used to make an image clickable.    
 Ex:
