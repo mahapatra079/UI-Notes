@@ -2,14 +2,11 @@
 
  ## Example - 
 
-     - Employee records
-     - Student marks
-     - Product lists
-     - Order details
-
-
-
-Reports and dashboards
+- Employee records
+- Student marks
+- Product lists
+- Order details
+- Reports and dashboards
 
  ### Important HTML Table Tags
 
@@ -29,6 +26,7 @@ Reports and dashboards
   
   ### Basic Table Structure
 
+```html
   <!DOCTYPE html>
    <html>
         <body>
@@ -56,7 +54,9 @@ Reports and dashboards
             </table>
         </body>
     </html>
+```
     
+```html
   <style>
     .employee-table {
         width: 100%;
@@ -78,51 +78,54 @@ Reports and dashboards
         background-color: #f5f5f5;
     }
   </style>
+```
 
 
- ## Understanding <th> vs <td>
+ ## Understanding `<th>` vs `<td>`
     
-  # <th> – Table Header
+  # `<th>` – Table Header
     
     - Defines a heading cell.
     - Text is bold and centered by default.
     - Provides semantic information about the column or row.
    
-  # <td> – Table Data
+  # `<td>` – Table Data
 
     - Defines a normal data cell.
     - Contains actual table information.
     - Text is left-aligned by default.
 
- ## Understanding <thead>, <tbody> and <tfoot> --> These tags organize the table into meaningful sections.
+ ## Understanding `<thead>`, `<tbody>` and `<tfoot>` --> These tags organize the table into meaningful sections.
  
  1. Rowspan --> These attributes are used to merge table cells. (Merges multiple rows into single celss)
-            ex - <th rowspan='2'></th>
+            ex - `<th rowspan='2'></th>`
  
  2. colspan --> colspan merges multiple columns horizontally.
-            ex- <th colspan='2'></th> ## header occupies two columns.
+            ex- `<th colspan='2'></th>` ## header occupies two columns.
  
  3. Rowspan --> rowspan merges multiple rows vertically.
-            ex - <th rowspan="2">Frontend</th> ## first cell occupies two rows.
+            ex - `<th rowspan="2">Frontend</th>` ## first cell occupies two rows.
 
        ## Difference between Rowspan and Colspan
 
-        Attribute	Direction	Purpose
-
-        rowspan	    Vertical	Merges rows
-        colspan	    Horizontal	Merges columns
+| Attribute | Direction | Purpose |
+| --- | --- | --- |
+| rowspan | Vertical | Merges rows |
+| colspan | Horizontal | Merges columns |
  
  
  4. Caption Tag – <caption> ---> Used to provide a title or description for a table.
-             ex-  <caption>Employee Information</caption>
+             ex-  `<caption>Employee Information</caption>`
 
     
  5. Colgroup and Col Tags ---> Used to apply styling or properties to specific columns.
-             ex -   
+             ex -
+             ```html
                 <colgroup>
                     <col style="background-color: lightblue;"> ## targets the first column.
                     <col style="background-color: lightyellow;"> ## targets the second column.
                 </colgroup>
+             ```
 
 
  6. Cellpadding ---> cellpadding defines the space between the cell content and its border.(inner spacing)
@@ -140,6 +143,7 @@ Reports and dashboards
 
     Note:- Both cellpadding and cellspacing are obsolete in HTML5. Use CSS instead.
 
+```html
  <style>
     table {
         border-collapse: collapse; ## To remove the gaps between cells:
@@ -153,16 +157,18 @@ Reports and dashboards
         border-spacing: 10px; ## cellspacing
     }
  </style>
+```
 
  ## How do you make an HTML table accessible? 
     
-   - Use <caption> to describe the table.
-   - Use <th> for header cells.
-   - Use scope="col" for column headers.
-   - Use scope="row" for row headers.
+   - Use `<caption>` to describe the table.
+   - Use `<th>` for header cells.
+   - Use `scope="col"` for column headers.
+   - Use `scope="row"` for row headers.
    - Associate complex headers appropriately.
 
    ex:
+```html
   <table>
     <thead>
       <tr>
@@ -177,3 +183,4 @@ Reports and dashboards
       </tr>
    </tbody>
 </table>
+```
