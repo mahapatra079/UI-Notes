@@ -10,18 +10,18 @@
 
  ### Important HTML Table Tags
 
-  Tag	        Purpose
-
-  <table>	    Defines a table
-  <tr>	        Defines a table row
-  <th>	        Defines a header cell
-  <td>	        Defines a data cell
-  <thead>	    Groups header rows
-  <tbody>	    Groups body rows
-  <tfoot>	    Groups footer rows
-  <caption>	    Defines the table title
-  <colgroup>	Groups columns for styling
-  <col>	        Specifies properties for a column
+| Tag | Purpose |
+| --- | --- |
+| `<table>` | Defines a table |
+| `<tr>` | Defines a table row |
+| `<th>` | Defines a header cell |
+| `<td>` | Defines a data cell |
+| `<thead>` | Groups header rows |
+| `<tbody>` | Groups body rows |
+| `<tfoot>` | Groups footer rows |
+| `<caption>` | Defines the table title |
+| `<colgroup>` | Groups columns for styling |
+| `<col>` | Specifies properties for a column |
 
   
   ### Basic Table Structure
