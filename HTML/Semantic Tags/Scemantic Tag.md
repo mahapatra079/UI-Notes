@@ -246,23 +246,23 @@
 
 ## Important attributes of `<a>`
 
-    Attribute	        Purpose
-
-    href	            Specifies the destination URL
-    target	            Specifies where to open the link
-    rel	Defines         the relationship between current and linked document
-    download	        Downloads the linked resource
-    title	            Provides additional information
+| Attribute | Purpose |
+| --- | --- |
+| `href` | Specifies the destination URL |
+| `target` | Specifies where to open the link |
+| `rel` | Defines the relationship between the current and linked documents |
+| `download` | Downloads the linked resource |
+| `title` | Provides additional information |
 
 
  ## Target ---> There are four commonly used target values:
 
-    Value              Description
-
-    _self	            Opens in the same tab (default)
-    _blank	            Opens in a new tab/window
-    _parent            	Opens in the parent browsing context    
-    _top               	Opens in the top-level browsing context
+| Value | Description |
+| --- | --- |
+| `_self` | Opens in the same tab (default) |
+| `_blank` | Opens in a new tab/window |
+| `_parent` | Opens in the parent browsing context |
+| `_top` | Opens in the top-level browsing context |
 
 Ex:
 ```html
