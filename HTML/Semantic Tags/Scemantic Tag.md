@@ -9,10 +9,12 @@
           - Usually displayed in italic by default.
           - Screen readers may convey the emphasis through speech.
           
-         Ex: 
-            <p>
-               You <em>must</em> complete this task.
-            </p>
+      Ex:
+     ```html
+     <p>
+       You <em>must</em> complete this task.
+     </p>
+     ```
   
   2) <strong> – Strong Importance
               - Indicates that text has strong importance, seriousness, or urgency.
@@ -20,10 +22,12 @@
               - Provides semantic importance to the content.
               - Screen readers may announce it with emphasis.
         
-         ex: 
-            <p>
-                <strong>Warning!</strong> Do not switch off the computer.
-            </p>
+     Ex:
+     ```html
+     <p>
+       <strong>Warning!</strong> Do not switch off the computer.
+     </p>
+     ```
 
 
 ## Tag	Purpose
@@ -76,21 +80,25 @@
     - It is a block-level element.
     - Browsers automatically add some margin before and after paragraphs.
 
-    Ex - 
-         <p>HTML stands for HyperText Markup Language.</p>
-         <p>It is used to structure web pages.</p>
+    Ex:
+    ```html
+    <p>HTML stands for HyperText Markup Language.</p>
+    <p>It is used to structure web pages.</p>
+    ```
 
  2. Line Break Tag – <br>
 
    - Used to break a line without starting a new paragraph.
    - It is a void element (no closing tag).
 
-   Ex - 
-        <p>
-            Amit Kumar<br>
-            Frontend Developer<br>
-            India
-        </p>
+   Ex:
+    ```html
+    <p>
+      Amit Kumar<br>
+      Frontend Developer<br>
+      India
+    </p>
+    ```
 
 
  3. Horizontal Rule Tag – <hr>
@@ -113,14 +121,16 @@
 
     1. Ordered List – <ol> ---> An ordered list displays items in a specific sequence, usually using numbers.
 
-        Ex: 
-            <h2>Steps to Learn React</h2>
-            <ol>
-                <li>Learn HTML</li>
-                <li>Learn CSS</li>
-                <li>Learn JavaScript</li>
-                <li>Learn React</li>
-            </ol>
+        Ex:
+        ```html
+        <h2>Steps to Learn React</h2>
+        <ol>
+          <li>Learn HTML</li>
+          <li>Learn CSS</li>
+          <li>Learn JavaScript</li>
+          <li>Learn React</li>
+        </ol>
+        ```
 
         ## Important <ol> attributes
 
@@ -134,36 +144,42 @@
         start="5"	Starts numbering from 5
         reversed	Displays numbering in reverse order
 
-        Ex: Output: C, D, E.
-            <ol type="A" start="3">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-            </ol>
+        Ex (Output: C, D, E):
+        ```html
+        <ol type="A" start="3">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ol>
+        ```
 
    2. Unordered List – <ul> ---> An unordered list displays items using bullet points instead of numbers.
 
-        Ex: 
-            <h2>Frontend Technologies</h2>
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>React</li>
-            </ul>
+        Ex:
+        ```html
+        <h2>Frontend Technologies</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>React</li>
+        </ul>
+        ```
 
-          ## Important CSS list-style-type values
+        ## Important CSS list-style-type values
           
-            Value	Appearance
-            disc	Filled circle
-            circle	Empty circle
-            square	Square bullet
-            none	No bullet
+        Value	Appearance
+        disc	Filled circle
+        circle	Empty circle
+        square	Square bullet
+        none	No bullet
 
-            Ex: 
-                ul {
-                    list-style-type: none;
-                }
+        Ex:
+        ```css
+        ul {
+          list-style-type: none;
+        }
+        ```
     
     3. Description List – <dl> ---> A description list is used to display terms along with their descriptions.
 
@@ -173,34 +189,38 @@
             - <dt> – Defines the term.
             - <dd> – Defines the description.
 
-        Ex : 
-            <dl>
-                <dt>HTML</dt>
-                <dd>HyperText Markup Language</dd>
-                <dt>CSS</dt>
-                <dd>Cascading Style Sheets</dd>
-                <dt>JS</dt>
-                <dd>JavaScript</dd>
-            </dl>
+        Ex:
+        ```html
+        <dl>
+          <dt>HTML</dt>
+          <dd>HyperText Markup Language</dd>
+          <dt>CSS</dt>
+          <dd>Cascading Style Sheets</dd>
+          <dt>JS</dt>
+          <dd>JavaScript</dd>
+        </dl>
+        ```
 
     4. Nested Lists ---> A nested list means placing one list inside another list.
         
- Ex: 
-      <ul>
-        <li>Frontend
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-            </ul>
-        </li>
-        <li>Backend
-            <ul> 
-                <li>Python</li>
-                <li>Node.js</li>
-            </ul>
-        </li>
-    </ul>
+       Ex:
+       ```html
+       <ul>
+         <li>Frontend
+           <ul>
+             <li>HTML</li>
+             <li>CSS</li>
+             <li>JavaScript</li>
+           </ul>
+         </li>
+         <li>Backend
+           <ul>
+             <li>Python</li>
+             <li>Node.js</li>
+           </ul>
+         </li>
+       </ul>
+       ```
 
 
 ### HTML Links (<a>) and Images (<img>) ---> These are two of the most important HTML elements used in frontend development.
@@ -211,9 +231,15 @@
 
  1. Anchor Tag – <a>  ---> The anchor tag is used to create hyperlinks. It allows users to navigate to another webpage, website, file, email address, or a specific section of the same page.
 
-     Syntax - <a href="URL">Link Text</a>
+     Syntax:
+     ```html
+     <a href="URL">Link Text</a>
+     ```
 
-      Ex: <a href="https://www.google.com"> Visit Google</a>
+     Ex:
+     ```html
+     <a href="https://www.google.com">Visit Google</a>
+     ```
 
 
 ## Important attributes of <a>
@@ -236,58 +262,73 @@
     _parent            	Opens in the parent browsing context    
     _top               	Opens in the top-level browsing context
 
-    Ex: 
-        <a href="https://www.google.com"
-            target="_blank"
-            rel="noopener noreferrer"> # security and privacy
-            Open Google
-        </a>
+Ex:
+```html
+<a href="https://www.google.com"
+   target="_blank"
+   rel="noopener noreferrer">
+  Open Google
+</a>
+```
             
 
  2. Different Types of Links --->
 
      1. Absolute URL --> Points to a complete external URL.
 
-         ex :- <a href="https://www.google.com">Google</a>
+         Ex:
+         ```html
+         <a href="https://www.google.com">Google</a>
+         ```
 
      2. Relative URL --> Points to a resource within your website.
 
-        ex: <a href="/about.html">About Us</a>
+        Ex:
+        ```html
+        <a href="/about.html">About Us</a>
+        ```
 
      3. Email Link --> Opens the default email application.
 
-        ex: 
-            <a href="mailto:amit@example.com">
-                Send Email
-            </a>
+        Ex:
+        ```html
+        <a href="mailto:amit@example.com">Send Email</a>
+        ```
     
      4. Telephone Link --> Allows users to initiate a phone call on supported devices.
 
-        ex: 
-            <a href="tel:+919876543210">
-                Call Us
-            </a> 
+        Ex:
+        ```html
+        <a href="tel:+919876543210">Call Us</a>
+        ```
     
      5. Internal Page Navigation --> Navigates to a particular section of the same page.
 
-        ex: 
-          <a href="#contact">Go to Contact</a>
-          <h2 id="contact">Contact Section</h2>
+        Ex:
+        ```html
+        <a href="#contact">Go to Contact</a>
+        <h2 id="contact">Contact Section</h2>
+        ```
 
          
 
  3. Image Tag – <img> ---> The image tag is used to display images on a webpage.
               - It is a void element, meaning it doesn't require a closing tag.
 
-     Syntax - <img src="image.jpg" alt="Description">
+     Syntax:
+     ```html
+     <img src="image.jpg" alt="Description">
+     ```
 
-     Ex: 
-         <img
-            src="./image_tag.jpeg"
-            alt="Laptop"
-            width="200"
-            height="200"
-        />
+     Ex:
+     ```html
+     <img
+       src="./image_tag.jpeg"
+       alt="Laptop"
+       width="200"
+       height="200"
+     />
+     ```
     
     ## Important attributes of <img>
          
@@ -301,11 +342,13 @@
 
 ## Understanding alt ---> The alt attribute provides alternative text when an image cannot be displayed and makes image content accessible to screen-reader users.
 
-  Ex:- 
-    <img
-        src="./image_tag.jpeg"
-        alt="Laptop placed on a wooden desk"
-    />
+  Ex:
+  ```html
+  <img
+    src="./image_tag.jpeg"
+    alt="Laptop placed on a wooden desk"
+  />
+  ```
 
 ## Understanding loading ---> 
  Two important values:
@@ -313,22 +356,26 @@
     - eager –> Loads the image immediately (default).
  For important above-the-fold images, avoid lazy loading if it would delay rendering.
 
-  ex: 
-     <img
-        src="./image_tag.jpeg"
-        alt="Product image"
-        loading="lazy"
-     />
+  Ex:
+  ```html
+  <img
+    src="./image_tag.jpeg"
+    alt="Product image"
+    loading="lazy"
+  />
+  ```
 
 # Can We Use <img> Inside <a> ?
     
    Yes! This is frequently used to make an image clickable.    
-    ex: 
-       <a href="https://www.google.com">
-           <img
-              src="./image_tag.jpeg"
-              alt="Visit Google"
-              width="150"
-           />
-       </a>
+Ex:
+```html
+<a href="https://www.google.com">
+  <img
+    src="./image_tag.jpeg"
+    alt="Visit Google"
+    width="150"
+  />
+</a>
+```
 
