@@ -42,152 +42,140 @@ Example:
 ```
 In this example, `href` is an attribute of the `<a>` tag that specifies the URL of the page the link goes to.
 
-### Iframe - An iframe (Inline Frame) is an HTML element used to embed another webpage or external resource inside the current webpage.
+## Iframes
 
-  For example:
-        - Embedding Google Maps.
-        - Embedding YouTube videos.
-        - Displaying another webpage.
-        - Integrating third-party applications.
-        - Embedding documents or dashboards.
+An iframe (inline frame) embeds another webpage or external resource within the current page. Common uses include:
 
-  Syntax - `<iframe src="URL"></iframe>`
+- Embedding maps or videos.
+- Displaying another webpage.
+- Integrating third-party applications.
+- Embedding documents or dashboards.
 
-  Ex: 
-   ```html 
-    <iframe
-        src="https://example.com"
-        width="600"
-        height="400">
-    </iframe>
-   ```         
+Basic syntax:
 
-## Important Attributes of Iframe
+```html
+<iframe src="https://example.com" width="600" height="400" title="Example page"></iframe>
+```
 
-      Attribute	            Purpose
+### Iframe Attributes
 
-      src           	     Specifies the URL of the embedded resource
-      width	                 Defines iframe width
-      height	             Defines iframe height
-      title       	         Provides an accessible description
-      name	                 Gives the iframe a browsing-context name
-      loading	             Controls loading behavior
-      allow	Specifies        permitted features
-      allowfullscreen	     Allows fullscreen mode
-      sandbox	             Applies security restrictions
-      referrerpolicy	     Controls referrer information sent
+| Attribute | Purpose |
+| --- | --- |
+| `src` | Specifies the URL of the embedded resource. |
+| `width` | Defines the iframe width. |
+| `height` | Defines the iframe height. |
+| `title` | Provides an accessible description. |
+| `name` | Gives the iframe a browsing-context name. |
+| `loading` | Controls the loading behavior. |
+| `allow` | Specifies permitted features. |
+| `allowfullscreen` | Allows fullscreen mode. |
+| `sandbox` | Applies security restrictions. |
+| `referrerpolicy` | Controls the referrer information sent. |
 
+### Embedding a YouTube Video
 
- 3. Embedding YouTube Videos Using Iframe
+Replace `VIDEO_ID` with the video's YouTube ID:
 
-      ```html  
-        <iframe
-            width="560"
-            height="315"
-            src="https://www.youtube.com/embed/VIDEO_ID"
-            title="YouTube video player"
-            allowfullscreen>
-        </iframe>
-        ```
+```html
+<iframe
+  width="560"
+  height="315"
+  src="https://www.youtube.com/embed/VIDEO_ID"
+  title="YouTube video player"
+  allowfullscreen>
+</iframe>
+```
 
-      ## Here:
-              - width – Video width.
-              - height – Video height.
-              - src – YouTube embed URL.
-              - allowfullscreen – Allows fullscreen playback.
-    
- 4. Embedding Google Maps - Another common use case is displaying Google Maps inside a website.
+### Embedding a Google Map
 
-    ```html  
-        <iframe
-            src="GOOGLE_MAPS_EMBED_URL"
-            width="600"
-            height="450"
-            style="border:0;"
-            loading="lazy"
-            allowfullscreen
-            title="Office Location">
-        </iframe> 
-      ```
+Replace `GOOGLE_MAPS_EMBED_URL` with the map's embed URL:
 
-## HTML Entities:
-   - HTML Entities are special codes used to display reserved characters, special symbols, and characters that are difficult to type directly using a keyboard.
+```html
+<iframe
+  src="GOOGLE_MAPS_EMBED_URL"
+  width="600"
+  height="450"
+  style="border: 0;"
+  loading="lazy"
+  allowfullscreen
+  title="Office location">
+</iframe>
+```
 
-   - For example:
+## HTML Entities
 
-         < – Less than symbol.
-         > – Greater than symbol.
-         © – Copyright symbol.
-         ® – Registered trademark.
-         ₹ – Indian Rupee symbol.
+HTML entities display reserved characters, special symbols, and characters that may be difficult to type directly. For example, `<` and `>` are used in HTML tag syntax.
 
-   - HTML uses certain characters for its own syntax. For example, `< and >` define HTML tags.
+| Character | Description |
+| --- | --- |
+| `&lt;` | Less-than sign (`<`). |
+| `&gt;` | Greater-than sign (`>`). |
+| `&copy;` | Copyright symbol (`©`). |
+| `&reg;` | Registered trademark symbol (`®`). |
+| `&#8377;` | Indian rupee symbol (`₹`). |
 
-    ex:  
-      ```html
-        <p>5 &lt; 10</p>
-        <p>10 &gt; 5</p>
-        <p>HTML &amp; CSS</p>
-     ```
+Use entities to display reserved characters in HTML:
 
-   # There are two common ways to represent HTML entities.
-      
-      1. Named Entity: `&entity_name;`
-      2. Numeric Entity:`&#entity_number;`
-      3. Hexadecimal Entity:`&#xhexadecimal_number;`
+```html
+<p>5 &lt; 10</p>
+<p>10 &gt; 5</p>
+<p>HTML &amp; CSS</p>
+```
 
-      ex:
+### Entity Formats
 
-         ```html
-             <p>&copy;</p>
-             <p>&#169;</p>
-             <p>&#xA9;</p>
-          ```
+HTML entities can be written using a name, a decimal number, or a hexadecimal number:
 
-    # Non-Breaking Space 
+1. Named: `&entity_name;`
+2. Decimal: `&#entity_number;`
+3. Hexadecimal: `&#xhexadecimal_number;`
 
-       - It creates a space between words that the browser will not use as a line-break opportunity.
+These examples all display the copyright symbol:
 
-       ex: 
-            ```html
-            <p>Amit&nbsp;Kumar&nbsp;Mahapatra</p>
-            ```
-    
-    # Copyright, Trademark and Other Symbols
+```html
+<p>&copy;</p>
+<p>&#169;</p>
+<p>&#xA9;</p>
+```
 
-       ```html
-            <p>&copy; 2026 Amit Portfolio</p>
-            <p>Brand Name &trade;</p>   
-            <p>Price: &#8377; 1500</p>
-            <p>Temperature: 30&deg;C</p>
-          ```
-    ## Mathematical Symbols
+### Non-Breaking Space
 
-        ```html
-            <p>10 &ne; 20</p>
-            <p>5 &le; 10</p>
-            <p>10 &ge; 5</p>
-            <p>&pi; = 3.14159</p>
-        ```
+The non-breaking space (`&nbsp;`) prevents a line break between words:
 
-### Void Elements: 
+```html
+<p>Amit&nbsp;Kumar&nbsp;Mahapatra</p>
+```
 
-    - Void elements are HTML elements that cannot have child elements and do not require a closing tag.
+### Copyright, Trademark, and Other Symbols
 
-    - They are also commonly called:
-        - Empty elements
-        - Self-contained elements
-        - Void tags    
+```html
+<p>&copy; 2026 Amit Portfolio</p>
+<p>Brand Name &trade;</p>
+<p>Price: &#8377; 1500</p>
+<p>Temperature: 30&deg;C</p>
+```
 
-   example:  
-  
-    ```html
-        <img src="profile.jpg" alt="Profile Image">
-        <br>
-        <hr>
-        <input type="text">
-    ```
+### Mathematical Symbols
 
+```html
+<p>10 &ne; 20</p>
+<p>5 &le; 10</p>
+<p>10 &ge; 5</p>
+<p>&pi; = 3.14159</p>
+```
+
+## Void Elements
+
+Void elements cannot have child elements and do not need a closing tag. They are also called empty elements.
+
+Examples include `<img>`, `<br>`, `<hr>`, and `<input>`:
+
+```html
+<img src="profile.jpg" alt="Profile image">
+<br>
+<hr>
+<input type="text">
+```
 
 ## Conclusion
 HTML is the backbone of web development, allowing developers to structure content on the web. Understanding HTML is essential for creating websites and web applications.

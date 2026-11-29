@@ -383,54 +383,46 @@ Ex:
 </a>
 ```
 
-## Audio and Video Tags:
+## Audio and Video
 
-  - HTML5 provides built-in elements to play audio and video directly in a browser without requiring external plugins such as Flash.
+HTML5 provides built-in elements for playing audio and video in the browser without external plugins.
 
-  - There are two main elements:
-      1. `<audio>` – Used to play audio files.
-      2. `<video>` – Used to play video files.
+- `<audio>` embeds sound content.
+- `<video>` embeds video content.
 
-   - These are commonly used in media websites, online courses, streaming platforms, and web applications.
-    
-     1. Audio Tag 
+These elements are commonly used on media websites, in online courses, and in web applications.
 
-        - The `<audio>` element is used to embed sound content into a webpage.
-        - Syntax: `<audio src="music.mp3" controls></audio>`
+### Audio
 
-        ex: 
-        ```html
-            <audio controls>
-              <source src="music.mp3" type="audio/mpeg">
-              Your browser does not support audio.
-          </audio>
-          ```
-        -  The browser displays an audio player with playback controls.
-        
-        # Important Audio Attributes
+Use the `<audio>` element to add sound to a webpage:
 
-          Attribute	    Purpose
+```html
+<audio controls>
+  <source src="music.mp3" type="audio/mpeg">
+  Your browser does not support audio.
+</audio>
+```
 
-          controls	    Displays audio controls
-          autoplay	    Starts playback automatically
-          loop	        Repeats audio continuously
-          muted	        Starts with audio muted
-          preload	      Specifies how much audio to preload
-          src         	Specifies audio file location
+The browser displays an audio player with playback controls.
 
+#### Audio Attributes
 
-     2. Video Tag
+| Attribute | Purpose |
+| --- | --- |
+| `controls` | Displays audio controls. |
+| `autoplay` | Starts playback automatically. |
+| `loop` | Repeats the audio continuously. |
+| `muted` | Starts playback muted. |
+| `preload` | Specifies how much audio to preload. |
+| `src` | Specifies the audio file location. |
 
-        - The `<video>` element is used to embed video content into a webpage.
-        - Syntax: `<video src="movie.mp4" controls></video>`
+### Video
 
-        ex:
-        ``` html
-         <video width="500" height="300" controls>
-            <source src="movie.mp4" type="video/mp4">
-            Your browser does not support video.
-        </video>
-        ```
-        
-    
-        
+Use the `<video>` element to add video to a webpage:
+
+```html
+<video width="500" height="300" controls>
+  <source src="movie.mp4" type="video/mp4">
+  Your browser does not support video.
+</video>
+```
