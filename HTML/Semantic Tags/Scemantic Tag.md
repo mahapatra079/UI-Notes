@@ -1,4 +1,74 @@
-### Semantic HTML Tags - Semantic tags are HTML elements that clearly describe their meaning and purpose.
+# HTML Elements and Semantic HTML
+
+Semantic HTML elements describe the purpose or meaning of their content. They improve
+readability, accessibility, maintainability, and SEO.
+
+## HTML5 Page Structure Elements
+
+| Tag | Purpose |
+| --- | --- |
+| `<header>` | Introductory or navigation content for a page or section |
+| `<nav>` | Main navigation links |
+| `<main>` | The page's main and unique content; use only once per page |
+| `<section>` | A thematic grouping of related content |
+| `<article>` | Independent, self-contained content |
+| `<aside>` | Related or supplementary content |
+| `<footer>` | Closing or footer content for a page or section |
+
+Example:
+
+```html
+<header>
+  <h1>My Website</h1>
+</header>
+
+<nav>
+  <a href="/">Home</a>
+  <a href="/about">About</a>
+</nav>
+
+<main>
+  <article>
+    <h2>Article Title</h2>
+    <p>Article content</p>
+  </article>
+
+  <aside>
+    <p>Related information</p>
+  </aside>
+</main>
+
+<footer>
+  <p>Copyright 2026</p>
+</footer>
+```
+
+## HTML5 Content and Media Elements
+
+| Tag | Purpose |
+| --- | --- |
+| `<figure>` | Self-contained image, illustration, code, or other media |
+| `<figcaption>` | Caption for a `<figure>` |
+| `<mark>` | Text highlighted for reference or relevance |
+| `<time>` | A date or time with machine-readable meaning |
+| `<audio>` | Embedded sound content |
+| `<video>` | Embedded video content |
+| `<source>` | A media resource for `<audio>` or `<video>` |
+
+Example:
+
+```html
+<figure>
+  <img src="./image_tag.jpeg" alt="Laptop on a desk">
+  <figcaption>A laptop used for frontend development</figcaption>
+</figure>
+
+<p>Posted on <time datetime="2026-12-09">December 9, 2026</time>.</p>
+```
+
+## Text-Level Semantic Elements
+
+### `<em>` and `<strong>`
 
 `<em>` vs `<strong>` in HTML
 
@@ -30,7 +100,7 @@
      ```
 
 
-## Tag Purpose
+### Text Tag Purpose
 
 | Tag | Purpose |
 | --- | --- |
@@ -40,7 +110,7 @@
 | `<strong>` | Strong importance |
 
 
-### Heading Tags in HTML (H1 to H6)
+## Heading Tags
 
    - HTML provides six heading tags, from `<h1>` to `<h6>`, to define headings and subheadings on a webpage.
    - They help organize content into a meaningful hierarchy and improve readability, accessibility, and SEO.
@@ -73,8 +143,24 @@
         - `<b>` → Visual attention.
         - `<i>` → Alternate voice or mood.
 
+## General and Presentational Elements
 
-### Paragraph, Line Break & Horizontal Rule Tags
+These elements are valid HTML elements, but they should not be considered the same as
+HTML5 structural semantic elements:
+
+| Tag | Purpose | Semantic status |
+| --- | --- | --- |
+| `<b>` | Draw attention to text | Presentational |
+| `<i>` | Text in an alternate voice or mood | Presentational |
+| `<br>` | Insert a line break | Not structural or thematic |
+| `<div>` | Generic block-level container | Non-semantic |
+| `<span>` | Generic inline container | Non-semantic |
+
+Use `<strong>` or `<em>` instead of `<b>` or `<i>` when the text needs to communicate
+importance or emphasis. If an element needs only visual formatting, use CSS.
+
+
+## Paragraph and Thematic Break Elements
 
  1. Paragraph Tag – `<p>`
 
@@ -111,7 +197,7 @@
 
 
 
-### HTML Lists – Ordered, Unordered & Description Lists
+## Semantic List Elements
 
  ## HTML lists are used to group related information in a structured format. HTML provides three main types of lists.
 
@@ -226,7 +312,7 @@
        ```
 
 
-### HTML Links (`<a>`) and Images (`<img>`) ---> These are two of the most important HTML elements used in frontend development.
+## Links and Images
 
  ## `<a>` – Used to create hyperlinks and navigate between pages or resources.
  ## `<img>` – Used to display images on a webpage.
