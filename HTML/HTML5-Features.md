@@ -13,3 +13,13 @@
   - Drag and Drop API.
   - Web Workers.
   - WebSockets.
+
+
+## important HTML concepts for SEO
+
+ - Semantic HTML.
+ - Proper heading hierarchy.
+ - Title and meta description.
+ - Descriptive image alt text.
+ - Meaningful anchor text.
+ - Structured data.
