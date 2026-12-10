@@ -12,7 +12,7 @@
 - `<h1>` to `<h6>` – Defines headings.
 
 
-### Semantic HTML Tags - Semantic tags are HTML elements that clearly describe their meaning and purpose.
+### Semantic HTML - Semantic HTML means using HTML elements that describe the meaning of their content.
 
   Semantic tag	 Purpose
 
