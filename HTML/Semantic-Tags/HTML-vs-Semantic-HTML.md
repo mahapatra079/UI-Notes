@@ -71,10 +71,9 @@
 
 ### Note - Key difference: Both approaches can produce similar visual layouts with CSS, but semantic HTML communicates the meaning and role of each section.
 
-### Advantages of Semantic HTML
+## Benefits:
 
-1. SEO: Helps search engines understand webpage structure and content.
-2. Accessibility: Helps screen readers interpret webpage sections.
-3. Readability: Makes code easier for developers to understand.
-4. Maintainability: Makes large projects easier to manage.
-5. Structured content: Provides meaningful document organization.
+ 1. Improves accessibility.
+ 2. Helps search engines understand page structure.
+ 3. Makes code readable and maintainable.
+ 4. Provides meaningful document structure.
